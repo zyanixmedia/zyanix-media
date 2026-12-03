@@ -17,6 +17,11 @@ const slides = [
     src: "/4.mp4",
   },
 
+{
+    type: "video",
+    src: "/9.mp4",
+  },
+  
   {
     type: "video",
     src: "/5.mp4",
@@ -36,7 +41,7 @@ const slides = [
     src: "/7.mp4",
   },
  
- 
+   
 ];
 
 const ReelSlider = () => {
