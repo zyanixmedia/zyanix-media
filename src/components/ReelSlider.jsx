@@ -4,26 +4,22 @@ const slides = [
  
   {
     type: "video",
-    src: "/r5.mp4",
+    src: "/1.mp4",
   },
   
      {
     type: "video",
-    src: "/r2.mp4",
-  },
-     {
-    type: "video",
-    src: "/r.mp4",
+    src: "/3.mp4",
   },
 
    {
     type: "video",
-    src: "/r10.mp4",
+    src: "/4.mp4",
   },
 
   {
     type: "video",
-    src: "/r4.mp4",
+    src: "/5.mp4",
   },
     {
     type: "image",
@@ -32,18 +28,15 @@ const slides = [
 
   {
     type: "video",
-    src: "/r8.mp4",
+    src: "/6.mp4",
   },
 
   {
     type: "video",
-    src: "/r6.mp4",
+    src: "/7.mp4",
   },
  
-   {
-    type: "video",
-    src: "/r7.mp4",
-  },
+ 
 ];
 
 const ReelSlider = () => {
